@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#5b7de8">
+    <title>Apps - Мы Вам поможем</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <div class="logo">
+                    <img src="img/logo.png" alt="Логотип Apps" class="logo-img">
+                    <span class="logo-text">Apps</span>
+                </div>
+                <h1 class="hero-title animate__animated animate__fadeInLeft">
+                    Мы Вам поможем,<br>даже если Вы этого не хотите!
+                </h1>
+                <p class="hero-subtitle">
+                    Наша компания сама создаст для Вас дизайн,<br>
+                    нарисует картинки и напишет код. Вам останется<br>
+                    только оплатить счета
+                </p>
+                <a href="#order" class="btn-yellow">Готов заказать...</a>
+            </div>
+            <div class="hero-image animate__animated animate__fadeInRight">
+                <img src="img/header-img.png" alt="Мобильное приложение" class="phone-img">
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">
+                Что Вам необходимо?
+                <img src="img/f6.png" alt="Блокнот" class="title-icon">
+            </h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <img src="img/f3.png" alt="Карандаш и линейка" class="feature-icon">
+                    <h3>Что-то важное!</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+                <div class="feature-card">
+                    <img src="img/f4.png" alt="Воздушный шар" class="feature-icon">
+                    <h3>А может быть это?</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+                <div class="feature-card">
+                    <img src="img/f5.png" alt="Флаг" class="feature-icon">
+                    <h3>Возможно, и это тоже!!!</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="order" id="order">
+        <div class="container">
+            <h2 class="section-title dark">Форма заказа обратного звонка</h2>
+            <form class="contact-form" id="callback-form" action="#" method="POST">
+                <input type="text" name="name" placeholder="Ваше имя (не 'admin123')" required minlength="2"
+                    maxlength="50">
+                <input type="email" name="email" placeholder="E-mail (рабочий, не info@mail.ru)" required>
+                <input type="tel" name="phone" placeholder="Телефон (мы не спамим, честно!)" required
+                    pattern="[0-9+()\-\s]{10,18}" title="Телефон: 10–18 символов, только цифры и + ( ) - пробел">
+                <textarea name="message" rows="4" placeholder="Расскажите о вашей IT-боли: Excel, бумажки, хаос?"
+                    required minlength="10" maxlength="500"></textarea>
+                <button type="submit" class="btn-yellow btn-full">Спасите мой бизнес</button>
+            </form>
+        </div>
+    </section>
+
+
+    <section class="subscribe">
+        <div class="container">
+            <h2 class="section-title dark">Подписка на рассылку</h2>
+            <form class="contact-form" id="subscribe-form" novalidate>
+                <label>
+                    Имя
+                    <input type="text" id="sub-name" name="sub-name" placeholder="Ваше имя">
+                    <span class="error" id="err-name"></span>
+                </label>
+                <label>
+                    E-mail
+                    <input type="email" id="sub-email" name="sub-email" placeholder="you@mail.ru">
+                    <span class="error" id="err-email"></span>
+                </label>
+                <label>
+                    Возраст
+                    <input type="number" id="sub-age" name="sub-age" placeholder="от 16 до 100">
+                    <span class="error" id="err-age"></span>
+                </label>
+                <label>
+                    Тариф
+                    <select id="sub-plan" name="sub-plan">
+                        <option value="">-- выберите тариф --</option>
+                        <option value="Базовый">Базовый</option>
+                        <option value="Про">Про</option>
+                        <option value="Бизнес">Бизнес</option>
+                    </select>
+                    <span class="error" id="err-plan"></span>
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" id="sub-agree" name="sub-agree">
+                    Я согласен получать рассылку
+                    <span class="error" id="err-agree"></span>
+                </label>
+                <button type="submit" class="btn-yellow btn-full">Подписаться</button>
+            </form>
+            <div class="form-result" id="subscribe-result"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© Все на этом сайте защищено</p>
+            <p>БагФикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
